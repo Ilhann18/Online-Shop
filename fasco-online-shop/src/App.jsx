@@ -1,6 +1,6 @@
 import { Route, Routes } from "react-router-dom"
 import Header from "./components/Header"
-import NewArrivals from "./components/nav-pages/NewArrivals"
+import Products from "./components/nav-pages/Products"
 import Shop from "./components/nav-pages/Shop"
 import SignIn from "./components/nav-pages/SignIn"
 import SignUp from "./components/nav-pages/SignUp"
@@ -13,7 +13,7 @@ export default function App() {
       <div className="nav--container">
         <Routes>
           <Route path="/" element={<Home />}/>
-          <Route path="/newArrivals" element={<NewArrivals />}/>
+          <Route path="/products" element={<Products />}/>
           <Route path="/shop" element={<Shop />}/>
           <Route path="/signIn" element={<SignIn />}/>
           <Route path="/signUp" element={<SignUp />}/>

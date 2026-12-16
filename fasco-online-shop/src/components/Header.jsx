@@ -7,7 +7,7 @@ export default function Header() {
                 Fasco 
             </Link>
             <ul>
-                <CustomLink to="/newArrivals">New Arrivals</CustomLink>
+                <CustomLink to="/products">Products</CustomLink>
                 <CustomLink to="/shop">Shop</CustomLink>
                 <CustomLink to="/signIn">Sign In</CustomLink>
                 <CustomLink to="/signUp">Sign Up</CustomLink>

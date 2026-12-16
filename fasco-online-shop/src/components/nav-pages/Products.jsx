@@ -1,5 +1,5 @@
 export default function NewArrivals() {
     return (
-        <h1>New Arrivals</h1>
+        <h1>Products</h1>
     )
 }
