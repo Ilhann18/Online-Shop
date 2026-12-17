@@ -370,3 +370,178 @@ body {
   outline: 1px solid #000;
   outline-offset: 4px;
 }
+
+.newArrivals {
+  padding: 4rem 8vw;
+}
+
+.newArrivals--title {
+  font-family: Volkhov, sans-serif;
+  font-size: 2.4rem;
+  font-weight: 400;
+  color: #484848;
+  margin: 0 0 1rem;
+}
+
+.newArrivals--text {
+  max-width: 500px;
+  margin: 0 auto 2.5rem;
+  font-family: Poppins, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #8a8a8a;
+  line-height: 1.6;
+}
+
+.newArrivals--tabs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.newArrivals--tab {
+  padding: 0.8rem 1.6rem;
+  background-color: #fafafa;
+  color: #8a8a8a;
+  border: none;
+  border-radius: 10px;
+  font-family: Poppins, sans-serif;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.newArrivals--tab:hover {
+  color: #000;
+}
+
+.newArrivals--tab.active {
+  background-color: #000;
+  color: #fff;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.newArrivals--grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  text-align: left;
+}
+
+.productCard {
+  padding: 1rem;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  font-family: Poppins, sans-serif;
+  color: #484848;
+}
+
+.productCard--image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+  background: #e0e0e0;
+  cursor: pointer;
+}
+
+.productCard--row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+
+.productCard--name {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.stars {
+  --percent: calc(var(--rating) / 5 * 100%);
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  background: linear-gradient(90deg, #f5a623 var(--percent), #ddd var(--percent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-left: 0.5rem;
+  cursor: pointer;
+}
+
+.productCard--brand {
+  margin: 0 auto 2rem;
+  font-size: 0.65rem;
+  font-weight: 500;
+  color: #8a8a8a;
+}
+
+.productCard--review {
+  font-size: 0.65rem;
+  font-weight: 500;
+}
+
+.productCard--price {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.productCard--old-price {
+  margin-left: 0.5rem;
+  font-size: 0.8rem;
+  color: #aaa;
+  text-decoration: line-through;
+}
+
+.productCard--stock {
+  font-size: 0.65rem;
+  font-weight: 400;
+  color: #ff4646;
+  line-height: 1.3;
+  letter-spacing: -1%;
+}
+
+.newArrivals--more {
+  margin-top: 3rem;
+  padding: 0.9rem 2.5rem;
+  border: none;
+  border-radius: 10px;
+  background-color: #000;
+  color: #fff;
+  font-family: Poppins, sans-serif;
+  font-size: 0.8rem;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.newArrivals--more:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.newArrivals--more.active {
+  transform: translateY(2px) scale(0.97);
+}
+
+@media (max-width: 900px) {
+  .newArrivals--grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .newArrivals--grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react"
 import { collection, getDocs, query, where, orderBy, limit } from "firebase/firestore"
-import { db } from "../Firebase"
+import { db } from "../../Firebase"
 
 export default function Hero() {
 

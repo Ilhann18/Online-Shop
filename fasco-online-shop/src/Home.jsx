@@ -1,6 +1,7 @@
-import Hero from "./components/Hero"
-import Brands from "./components/Brands"
-import DealsOfTheMonth from "./components/DealsOfTheMonth"
+import Hero from "./components/home-components/Hero"
+import Brands from "./components/home-components/Brands"
+import DealsOfTheMonth from "./components/home-components/DealsOfTheMonth"
+import NewArrivals from "./components/home-components/NewArrivals"
 
 export default function Home() {
     return (
@@ -8,6 +9,7 @@ export default function Home() {
             <Hero />
             <Brands />
             <DealsOfTheMonth />
+            <NewArrivals />
         </>
     )
 }

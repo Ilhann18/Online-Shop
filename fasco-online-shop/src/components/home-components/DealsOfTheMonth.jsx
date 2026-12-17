@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react"
 import { collection, query, getDocs, where } from "firebase/firestore"
-import { db } from "../Firebase"
+import { db } from "../../Firebase"
 
 const target = new Date("2026-12-31T23:59:59").getTime()
 
