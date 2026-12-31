@@ -5,6 +5,7 @@ import NewArrivals from "./components/home-components/NewArrivals"
 import FeaturedProduct from "./components/home-components/FeaturedProduct"
 import InstagramSection from "./components/home-components/InstagramSection"
 import Testimonials from "./components/home-components/Testimonials"
+import Newsletter from "./components/home-components/Newsletter"
 
 export default function Home() {
     return (
@@ -16,6 +17,7 @@ export default function Home() {
             <FeaturedProduct />
             <InstagramSection />
             <Testimonials />
+            <Newsletter />
         </>
     )
 }
