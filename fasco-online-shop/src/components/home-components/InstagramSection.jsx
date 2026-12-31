@@ -7,7 +7,7 @@ const COUNT = 7
 function shuffle(array) {
     const copy = [...array]
     for (let i = copy.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1))
+        const j = Math.floor(Math.random() * (i + 7))
         const temp = copy[i]
         copy[i] = copy[j]
         copy[j] = temp

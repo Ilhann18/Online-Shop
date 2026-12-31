@@ -826,6 +826,138 @@ body {
   aspect-ratio: 2 / 3;
 }
 
+.testimonials {
+  padding: 4rem 0 5rem;
+  background: #fafafa;
+  text-align: center;
+}
+
+.testimonials--title {
+  margin: 0 0 1rem;
+  font-family: Volkhov, sans-serif;
+  font-size: 2.4rem;
+  font-weight: 400;
+  color: #484848;
+}
+
+.testimonials--text {
+  max-width: 400px;
+  margin: 0 auto 3rem;
+  font-family: Poppins, sans-serif;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: #8a8a8a;
+}
+
+.testimonials--stage {
+  position: relative;
+  height: 320px;
+  overflow: hidden;
+}
+
+.testimonial {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  width: min(520px, 86vw);
+  padding: 2rem 2.2rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.testimonial--active {
+  transform: translate(-50%, -50%);
+  z-index: 3;
+}
+
+.testimonial--prev {
+  transform: translate(-50%, -50%) translateX(-46%) scale(0.75);
+  z-index: 2;
+  cursor: pointer;
+}
+
+.testimonial--next {
+  transform: translate(-50%, -50%) translateX(46%) scale(0.75);
+  z-index: 2;
+  cursor: pointer;
+}
+
+.testimonial--far-prev {
+  transform: translate(-50%, -50%) translateX(-46%) scale(0.75);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.testimonial--far-next {
+  transform: translate(-50%, -50%) translateX(46%) scale(0.75);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.testimonial--photo {
+  flex-shrink: 0;
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  box-shadow: -12px 12px 0 #d9d9d9;
+}
+
+.testimonial--body {
+  min-width: 0;
+}
+
+.testimonial--quote {
+  margin: 0 0 0.8rem;
+  font-family: Poppins, sans-serif;
+  font-size: 0.7rem;
+  line-height: 1.6;
+  color: #484848;
+}
+
+.testimonial--body .stars {
+  display: inline-block;
+  font-size: 1rem;
+  margin-left: 0;
+  cursor: default;
+}
+
+.testimonial--line {
+  width: 130px;
+  margin: 0.8rem 0;
+  border: 0;
+  border-top: 1px solid #484848;
+}
+
+.testimonial--name {
+  margin: 0;
+  font-family: Volkhov, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: #484848;
+}
+
+.testimonial--role {
+  margin: 0.4rem 0 0;
+  font-family: Poppins, sans-serif;
+  font-size: 0.7rem;
+  color: #484848;
+}
+
+.testimonials--arrows {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-top: 2rem;
+}
+
 @media (max-width: 900px) {
   .newArrivals--grid {
     grid-template-columns: repeat(2, 1fr);
@@ -867,5 +999,28 @@ body {
 
   .instagram--image:nth-child(n + 3) {
     display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .testimonials--stage {
+    height: 460px;
+  }
+
+  .testimonial {
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
+  }
+
+  .testimonial--line {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .testimonial--prev,
+  .testimonial--next {
+    opacity: 0;
+    pointer-events: none;
   }
 }
