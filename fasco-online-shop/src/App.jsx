@@ -5,6 +5,7 @@ import Shop from "./components/nav-pages/Shop"
 import SignIn from "./components/nav-pages/SignIn"
 import SignUp from "./components/nav-pages/SignUp"
 import Home from "./Home"
+import Footer from "./components/Footer"
 
 export default function App() {
   return (
@@ -19,6 +20,7 @@ export default function App() {
           <Route path="/signUp" element={<SignUp />}/>
         </Routes>
       </div>
+      <Footer />
     </>
   )
 }
