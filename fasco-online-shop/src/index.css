@@ -1131,6 +1131,172 @@ body {
   color: #484848;
 }
 
+.shopHeader {
+  padding: 1rem 8vw 3rem;
+  align-items: center;
+}
+
+.shopHeader--title {
+  margin: 0 0 0.8rem;
+  font-family: Volkhov, sans-serif;
+  font-size: 2rem;
+  font-weight: 500;
+  color: #000;
+}
+
+.shopHeader--breadcrumb {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  font-family: Poppins, sans-serif;
+  font-size: 0.65rem;
+  color: #484848;
+}
+
+.shopHeader--breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.shop--layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 2rem;
+  align-items: start;
+  padding: 0 8vw 5rem;
+  text-align: center;
+}
+
+.shop--filtersTitle {
+  margin: 0;
+  font-family: Volkhov, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: #000;
+}
+
+.productToolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.productToolbar--sort {
+  border: none;
+  background: transparent;
+  font-family: Volkhov, sans-serif;
+  font-size: 0.85rem;
+  color: #000;
+  cursor: pointer;
+}
+
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem 1.2rem;
+}
+
+.shopCard--imageWrap {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: #e0e0e0;
+  cursor: pointer;
+}
+
+.shopCard--image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.shopCard--soldOut {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.4rem;
+  height: 3.4rem;
+  padding: 0.3rem;
+  border-radius: 50%;
+  background: rgba(120, 120, 120, 0.85);
+  color: #fff;
+  font-family: Poppins, sans-serif;
+  font-size: 0.55rem;
+  font-weight: 600;
+  line-height: 1.1;
+  text-align: center;
+  text-transform: uppercase;
+  transform: translate(-50%, -50%);
+}
+
+.shopCard--name {
+  margin: 0.8rem 0 0.3rem;
+  font-family: Volkhov, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #000;
+}
+
+.shopCard--price {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #000;
+}
+
+.shopCard--oldPrice {
+  margin-left: 0.5rem;
+  font-weight: 400;
+  color: #aaa;
+  text-decoration: line-through;
+}
+
+.shopCard--colors {
+  display: flex;
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+}
+
+.shopCard--swatch {
+  width: 14px;
+  height: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 50%;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 3rem;
+}
+
+.pagination--page {
+  width: 2rem;
+  height: 2rem;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: #484848;
+  font-family: Poppins, sans-serif;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.pagination--page.active {
+  background: #f0f0f0;
+  color: #000;
+}
+
+
+
 @media (max-width: 900px) {
   .newArrivals--grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1221,5 +1387,21 @@ body {
   .footer--top {
     justify-content: center;
     text-align: center;
+  }
+}
+
+@media (max-width: 900px) {
+  .shop--layout {
+    grid-template-columns: 1fr;
+  }
+
+  .productGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .productGrid {
+    grid-template-columns: 1fr;
   }
 }
